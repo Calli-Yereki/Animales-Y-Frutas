@@ -10,11 +10,13 @@ public class Main {
 		//HABITATS ------------------------------------------------------------------
 			// Habitat Sabanaaaaa (Calli) -------------------------------------------
 	        Habitat sabana = new Habitat("Sabana", 35.0, "África");
+	        Habitat desierto = new Habitat("Desierto", 40.0, "África");
 	    //---------------------------------------------------------------------------   
 	        
 	    //CUIDADORES
 			// Cuidador Calliiiiiiii (Calli) ----------------------------------------
 			Cuidador calli = new Cuidador("Calli Peña", 0, "Felinos");
+			Cuidador christofer = new Cuidador("Christofer Lopez", 0, "Felinos");
 	    //---------------------------------------------------------------------------
 			
 		//ORIGENES
@@ -39,6 +41,7 @@ public class Main {
 	        //Leon 1 y 2 por calli
 	        Leon leon1 = new Leon("Simba", 5, 190.0, sabana, calli);
 	        Leon leon2 = new Leon("Mufasa", 12, 250.0, sabana, calli);
+	        Leon leon3 = new Leon("Tiger", 7, 229.0, desierto, christofer);
 	    //---------------------------------------------------------------------------
 	    
 	        
@@ -46,6 +49,7 @@ public class Main {
 	        List<Object> elementos = new ArrayList<>();
 	        elementos.add(leon1);
 	        elementos.add(leon2);
+	        elementos.add(leon3);
 	        elementos.add(manzana1);
 	        elementos.add(manzana2);
 	        
